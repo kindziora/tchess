@@ -16,7 +16,7 @@
   "main": "build/index.js",
   "devDependencies": {
     "circular-json": "^0.5.9",
-    "flatted": "^2.0.0"
+    "flatted": "^3.4.2"
   },
   "dependencies": {
     "@types/node": "^11.9.0"
